@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1773579769078,
+      "tag": "0000_faulty_ares",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1773579873678,
+      "tag": "0001_volatile_the_stranger",
+      "breakpoints": true
+    }
+  ]
+}
