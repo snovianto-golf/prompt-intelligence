@@ -171,7 +171,7 @@ prompt-intelligence/
 
 ## About
 
-Built by [Novianto](https://github.com/snovianto-golf) as a hands-on project while studying AI, LLMs, and prompt engineering. The goal was to build something practical around a concept I was learning — structured LLM outputs — rather than just reading about it.
+Built by [Novianto](https://github.com/snovianto-codes) as a hands-on project while studying AI, LLMs, and prompt engineering. The goal was to build something practical around a concept I was learning — structured LLM outputs — rather than just reading about it.
 
 ---
 
